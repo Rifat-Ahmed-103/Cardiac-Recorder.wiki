@@ -1,4 +1,4 @@
-## Objectives
+## Objectives: 
 * To **Show a list of measurements** consisting of Blood pressure, Heart rate and Date of Measurement.
 * To **Add** a new measurement which always appends to the bottom end of the list.
 * To **View** and also **Edit** the details of an existing measurement.

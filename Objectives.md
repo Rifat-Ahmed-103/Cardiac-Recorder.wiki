@@ -1,4 +1,3 @@
-## Objectives: 
 * To **Show a List of Measurements** consisting Blood pressure, Heart rate and Date of Measurement.
 * To **Add a new measurement** which always Appends to the bottom end of the list at the Home Page.
 * To **view and edit** the details of an existing measurement.
